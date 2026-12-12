@@ -129,6 +129,35 @@ a{color:inherit;text-decoration:none}
   .asdf .col{border-right:0;padding:28px 0 30px}
 }
 
+
+/* asdf × jkl */
+.method{padding-top:140px}
+.keys{margin-top:52px;display:flex;align-items:center;gap:8px}
+.keys .key{width:58px;height:58px;display:grid;place-items:center;border:1px solid rgba(243,244,236,.28);background:#0F120F;border-radius:3px;font-family:var(--serif);font-size:24px;color:rgba(243,244,236,.72);transition:color .35s var(--ease),border-color .35s var(--ease),background .35s var(--ease);position:relative}
+.keys .key:hover{color:#0A0F08;background:var(--lime);border-color:var(--lime)}
+.keys .key.bump::after{content:"";position:absolute;bottom:7px;left:50%;transform:translateX(-50%);width:14px;height:2px;background:currentColor;opacity:.55;border-radius:1px}
+.keys .gap{width:34px}
+.tracks{margin-top:56px;display:grid;grid-template-columns:1fr 1fr;gap:64px}
+.track .th{font-family:var(--mono);font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--dim);padding-bottom:14px;border-bottom:1px solid var(--line-2)}
+.track .item{display:grid;grid-template-columns:42px 1fr;gap:18px;padding:22px 0;border-bottom:1px solid var(--line)}
+.track .l{font-family:var(--serif);font-size:26px;color:var(--lime);line-height:1.2}
+.track b{font-size:18px;font-weight:600;margin-right:10px}
+.track i{font-style:normal;font-family:var(--mono);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim)}
+.track p{margin-top:7px;font-size:15px;color:var(--muted);line-height:1.8;max-width:26em}
+.track.right .l{color:var(--ink);opacity:.55}
+.track.right .item:hover .l{color:var(--lime);opacity:1}
+.pair{margin-top:18px;font-size:13px;color:var(--dim);line-height:1.8}
+.loop{margin-top:44px;font-size:16px;color:var(--muted);max-width:38em}
+@media(max-width:1020px){
+  .tracks{grid-template-columns:1fr;gap:44px}
+  .keys .key{width:46px;height:46px;font-size:20px}
+  .keys .gap{width:14px}
+}
+@media(max-width:600px){
+  .keys{flex-wrap:wrap}
+  .keys .gap{display:none}
+}
+
 /* reveal */
 .js .rv{opacity:0;transform:translateY(14px)}
 .js .rv.in{opacity:1;transform:none;transition:opacity 1s var(--ease),transform 1s var(--ease)}
@@ -197,38 +226,40 @@ a{color:inherit;text-decoration:none}
 
 <section class="scene method" id="method">
   <div class="wrap">
-    <div class="kicker rv"><i></i>Method · Asdf</div>
-    <h2 class="rv">四个动作，一个闭环。</h2>
-    <p class="sub rv">ASDF 是键盘左手的第一排，所有功夫都从这四根手指开始。我们的方法论也一样：<b>分析、策略、部署、反馈</b>，缺一步，数据就停在报表里。</p>
+    <div class="kicker rv"><i></i>Method · Asdf × Jkl</div>
+    <h2 class="rv">左手推进，右手承接。</h2>
+    <p class="sub rv">ASDF 和 JKL 正好是双手落在键盘上的位置。左手把事往前推：分析、策略、部署、反馈；右手让结论站得住、留得下：论证、认知、闭环。<b>少了右手，左手跑得越快越危险。</b></p>
 
-    <div class="asdf rv">
-      <article class="col">
-        <span class="letter">A</span>
-        <span class="cn">分析</span>
-        <span class="en">Analyze</span>
-        <p>接入公开数据做体检：店铺、商品、竞品、AI 回答里提到谁。</p>
-      </article>
-      <article class="col">
-        <span class="letter">S</span>
-        <span class="cn">策略</span>
-        <span class="en">Strategize</span>
-        <p>从数据里提炼信号：定人群、定选品、定内容与打法的优先级。</p>
-      </article>
-      <article class="col">
-        <span class="letter">D</span>
-        <span class="cn">部署</span>
-        <span class="en">Deploy</span>
-        <p>把策略落成能执行的动作：页面、Listing、内容、渠道与投递。</p>
-      </article>
-      <article class="col">
-        <span class="letter">F</span>
-        <span class="cn">反馈</span>
-        <span class="en">Feedback</span>
-        <p>回收结果，归因复盘，变成下一轮的基线，再回到 A。</p>
-      </article>
+    <div class="keys rv" aria-hidden="true">
+      <span class="key" data-k="A">A</span>
+      <span class="key" data-k="S">S</span>
+      <span class="key" data-k="D">D</span>
+      <span class="key bump" data-k="F">F</span>
+      <span class="gap"></span>
+      <span class="key bump" data-k="J">J</span>
+      <span class="key" data-k="K">K</span>
+      <span class="key" data-k="L">L</span>
     </div>
 
-    <p class="loop rv">没有 F，数据只是一张报表。有了闭环，每一次执行都在把下一次判断做准。</p>
+    <div class="tracks rv">
+      <div class="track">
+        <div class="th">左手 · 推进</div>
+        <div class="item"><span class="l">A</span><div><b>分析</b><i>Analyze</i><p>接入公开数据做体检：店铺、商品、竞品、AI 回答里提到谁。</p></div></div>
+        <div class="item"><span class="l">S</span><div><b>策略</b><i>Strategize</i><p>从数据里提炼信号：定人群、定选品、定内容与打法的优先级。</p></div></div>
+        <div class="item"><span class="l">D</span><div><b>部署</b><i>Deploy</i><p>把策略落成能执行的动作：页面、Listing、内容、渠道与投递。</p></div></div>
+        <div class="item"><span class="l">F</span><div><b>反馈</b><i>Feedback</i><p>回收结果，归因复盘，变成下一轮的基线。</p></div></div>
+      </div>
+
+      <div class="track right">
+        <div class="th">右手 · 承接</div>
+        <div class="item"><span class="l">J</span><div><b>论证</b><i>Justify</i><p>核验策略、投入和判断是否合理、有据，先把拍脑袋的结论挡掉。</p></div></div>
+        <div class="item"><span class="l">K</span><div><b>认知</b><i>Know</i><p>把验证过的经验、案例和画像沉淀成可调取的资产，别每轮从零开始。</p></div></div>
+        <div class="item"><span class="l">L</span><div><b>闭环</b><i>Loop</i><p>结果回流成下一轮的起点。做完不是结束，是下一轮的输入。</p></div></div>
+        <p class="pair">四个对接点：A 对 J、S 对 K、D 取依据自 K、F 对 L。</p>
+      </div>
+    </div>
+
+    <p class="loop rv">F 和 J 键上那两条小凸起，是手指找回位置的地方。方法是同一件事：每一轮都从这两个点重新对齐。</p>
   </div>
 </section>
 
