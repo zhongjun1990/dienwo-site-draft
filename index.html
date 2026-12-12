@@ -166,17 +166,16 @@ a{color:inherit;text-decoration:none}
 
 
 /* magnetic snap: the two full-bleed panels lock to the top on desktop */
-@media(min-width:1021px){
-  html{scroll-snap-type:y proximity}
-  section{scroll-snap-align:start;scroll-snap-stop:normal}
-}
-@media(prefers-reduced-motion:reduce){
-  html{scroll-snap-type:none}
-}
+
+
+
+
+/* deck: JS drives the pull so every browser gets the same feel */
+.js .deckwrap{will-change:transform,opacity}
 
 /* reveal */
-.js .rv{opacity:0;transform:translateY(46px)}
-.js .rv.in{opacity:1;transform:none;transition:opacity .95s var(--ease),transform 1s var(--ease)}
+.js .rv{opacity:1;transform:none}
+.js .rv.in{opacity:1;transform:none}
 
 
 :focus-visible{outline:2px solid var(--lime);outline-offset:4px}
@@ -426,6 +425,55 @@ a{color:inherit;text-decoration:none}
   window.setTimeout(function(){
     [].slice.call(document.querySelectorAll('.rv')).forEach(function(e){e.classList.add('in');});
   },2000);
+
+  /* pull: each block is lifted into place as it enters, driven by scroll position */
+  var wraps=[].slice.call(document.querySelectorAll('.scene .wrap, .band .wrap'));
+  wraps.forEach(function(w){w.classList.add('deckwrap');});
+  var ticking=false;
+  function pull(){
+    ticking=false;
+    var vh=window.innerHeight;
+    wraps.forEach(function(w){
+      var r=w.getBoundingClientRect();
+      var start=vh*1.05, end=vh*0.45;
+      var t=(start-r.top)/(start-end);
+      t=Math.max(0,Math.min(1,t));
+      var e=1-Math.pow(1-t,3);
+      var y=(1-e)*Math.min(170,vh*0.18);
+      w.style.transform='translate3d(0,'+y.toFixed(1)+'px,0)';
+      w.style.opacity=(0.35+0.65*e).toFixed(3);
+    });
+  }
+  function onMove(){ if(!ticking){ticking=true;requestAnimationFrame(pull);} }
+  window.addEventListener('scroll',onMove,{passive:true});
+  window.addEventListener('resize',onMove,{passive:true});
+  if(reduce){wraps.forEach(function(w){w.style.transform='none';w.style.opacity=1;});}
+  else{pull();}
+
+  /* magnet: when the reader stops near a section edge, pull it flush */
+  var magnetLock=0, idle=null;
+  function nearest(limit){
+    var best=null,bd=limit;
+    sections.forEach(function(sec){
+      var top=sec.getBoundingClientRect().top;
+      if(Math.abs(top)<bd){bd=Math.abs(top);best=sec;}
+    });
+    return best?{sec:best,dist:bd}:null;
+  }
+  function magnet(){
+    if(reduce)return;
+    if(Date.now()<magnetLock)return;
+    var hit=nearest(window.innerHeight*0.22);
+    if(!hit||hit.dist<3)return;
+    magnetLock=Date.now()+700;
+    window.scrollTo({top:window.scrollY+hit.sec.getBoundingClientRect().top,behavior:'smooth'});
+  }
+  function schedule(){
+    clearTimeout(idle);
+    idle=setTimeout(magnet,170);
+  }
+  window.addEventListener('scroll',schedule,{passive:true});
+  window.addEventListener('touchend',schedule,{passive:true});
   })();
 </script>
 </body>
