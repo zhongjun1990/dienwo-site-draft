@@ -3,13 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>滴恩沃 · 把 AI 变成一支团队</title>
-<meta name="description" content="上海滴恩沃科技：十二个 AI 角色组成咨询团队，替企业做营销判断。产品是滴恩 GEO，服务是 FDE 现场部署与决策咨询。">
-<meta property="og:title" content="滴恩沃 · 把 AI 变成一支团队">
-<meta property="og:description" content="十二个 AI 角色，替一家公司做判断。">
+<title>滴恩沃 · 依托数据，为企业获客</title>
+<meta name="description" content="上海滴恩沃科技依托数字化为企业获客提供解决方案。核心方法论 ASDF：分析、策略、部署、反馈，四个动作闭环，由十二个 AI 角色执行。产品是滴恩 GEO。">
+<meta property="og:title" content="滴恩沃 · 依托数据，为企业获客">
+<meta property="og:description" content="ASDF：分析、策略、部署、反馈。四个动作，一个闭环，由 AI 执行。">
 <meta property="og:image" content="assets/hero.jpg">
 <meta property="og:type" content="website">
 <link rel="preload" as="image" href="assets/hero.jpg">
+<script>document.documentElement.className="js";</script>
 <style>
 :root{
   --void:#080A08; --void-2:#0E120E; --panel:#121712;
@@ -53,7 +54,7 @@ a{color:inherit;text-decoration:none}
 .hero .wrap{position:relative;z-index:2;padding-bottom:96px;padding-top:140px;width:100%}
 .kicker{display:flex;align-items:center;gap:14px;font-family:var(--mono);font-size:11.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--lime-dim)}
 .kicker i{width:40px;height:1px;background:var(--lime);opacity:.7;font-style:normal}
-.hero h1{margin-top:26px;font-size:clamp(44px,7.4vw,116px);max-width:9.6em}
+.hero h1{margin-top:26px;font-size:clamp(32px,4.4vw,74px);max-width:22em;line-height:1.2}
 .hero h1 em{font-style:normal;color:var(--lime)}
 .hero .sub{margin-top:30px;max-width:26em;font-size:19px;color:var(--muted);line-height:1.8}
 .hero .sub b{color:var(--ink);font-weight:500}
@@ -104,10 +105,33 @@ a{color:inherit;text-decoration:none}
 .foot{margin-top:110px;padding-top:28px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;font-size:12.5px;color:var(--dim)}
 .foot .def{max-width:54em;line-height:1.95;color:var(--muted)}
 
+
+/* asdf */
+.method{padding-top:140px}
+.asdf{margin-top:56px;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);position:relative}
+.asdf::before{content:"";position:absolute;top:-1px;left:0;width:16%;height:1px;background:linear-gradient(90deg,transparent,var(--lime),transparent);animation:sweep 7s linear infinite}
+@keyframes sweep{0%{left:0;opacity:0}8%{opacity:1}92%{opacity:1}100%{left:84%;opacity:0}}
+.asdf .col{border-right:1px solid var(--line);padding:34px 26px 40px 0;position:relative}
+.asdf .col:last-child{border-right:0}
+.asdf .letter{display:block;font-family:var(--serif);font-size:clamp(64px,7vw,104px);line-height:1;color:transparent;-webkit-text-stroke:1px rgba(201,242,125,.75);transition:color .5s var(--ease),-webkit-text-stroke-color .5s var(--ease)}
+.asdf .col:hover .letter,.asdf .col:focus-within .letter{color:var(--lime);-webkit-text-stroke-color:var(--lime)}
+.asdf .cn{display:block;margin-top:16px;font-size:22px;font-family:var(--serif);font-weight:600}
+.asdf .en{display:block;margin-top:4px;font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--dim)}
+.asdf .col p{margin-top:14px;font-size:15px;color:var(--muted);line-height:1.8;max-width:19em}
+.loop{margin-top:40px;font-size:16px;color:var(--muted);max-width:34em}
+@media(max-width:1020px){
+  .asdf{grid-template-columns:repeat(2,1fr)}
+  .asdf .col{border-bottom:1px solid var(--line);padding-right:24px}
+  .asdf .col:nth-child(2n){border-right:0}
+}
+@media(max-width:600px){
+  .asdf{grid-template-columns:1fr}
+  .asdf .col{border-right:0;padding:28px 0 30px}
+}
+
 /* reveal */
-.rv{opacity:0;transform:translateY(14px)}
-.rv.in{opacity:1;transform:none;transition:opacity 1s var(--ease),transform 1s var(--ease)}
-.no-js .rv{opacity:1;transform:none}
+.js .rv{opacity:0;transform:translateY(14px)}
+.js .rv.in{opacity:1;transform:none;transition:opacity 1s var(--ease),transform 1s var(--ease)}
 
 :focus-visible{outline:2px solid var(--lime);outline-offset:4px}
 
@@ -131,8 +155,9 @@ a{color:inherit;text-decoration:none}
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .hero .bg,.band .bg{animation:none;transform:none}
-  .rv{opacity:1;transform:none}
-  .rv.in{transition:none}
+  .asdf::before{animation:none;opacity:0}
+  .js .rv{opacity:1;transform:none}
+  .js .rv.in{transition:none}
 }
 </style>
 </head>
@@ -142,6 +167,7 @@ a{color:inherit;text-decoration:none}
   <div class="wrap">
     <a class="brand" href="#top">DIENWO<s>.</s></a>
     <nav aria-label="主导航">
+      <a href="#method">方法论</a>
       <a href="#business">业务</a>
       <a href="#product">产品</a>
       <a href="#mission">使命</a>
@@ -159,12 +185,50 @@ a{color:inherit;text-decoration:none}
   <div class="veil" aria-hidden="true"></div>
   <div class="wrap">
     <div class="kicker"><i></i>Shanghai · Since 2016</div>
-    <h1>把 AI 变成<br>一支<em>团队</em>。</h1>
-    <p class="sub">十二个 AI 角色组队干活：研究、取证、算账、写报告。<b>一支咨询团队一个月的工作，压到一天之内。</b></p>
+    <h1>我们依托数字化，<br>为企业获客<br>提供解决方案。</h1>
+    <p class="sub">依托数据，做成一件事：<b>ASDF</b>——分析、策略、部署、反馈。四个动作闭环，由十二个 AI 角色执行。</p>
     <div class="acts">
-      <a class="btn solid" href="#business">看业务</a>
+      <a class="btn solid" href="#method">看方法论</a>
       <a class="btn" href="https://dewgeo.cn/">第一个产品</a>
     </div>
+  </div>
+</section>
+
+
+<section class="scene method" id="method">
+  <div class="wrap">
+    <div class="kicker rv"><i></i>Method · Asdf</div>
+    <h2 class="rv">四个动作，一个闭环。</h2>
+    <p class="sub rv">ASDF 是键盘左手的第一排，所有功夫都从这四根手指开始。我们的方法论也一样：<b>分析、策略、部署、反馈</b>，缺一步，数据就停在报表里。</p>
+
+    <div class="asdf rv">
+      <article class="col">
+        <span class="letter">A</span>
+        <span class="cn">分析</span>
+        <span class="en">Analyze</span>
+        <p>接入公开数据做体检：店铺、商品、竞品、AI 回答里提到谁。</p>
+      </article>
+      <article class="col">
+        <span class="letter">S</span>
+        <span class="cn">策略</span>
+        <span class="en">Strategize</span>
+        <p>从数据里提炼信号：定人群、定选品、定内容与打法的优先级。</p>
+      </article>
+      <article class="col">
+        <span class="letter">D</span>
+        <span class="cn">部署</span>
+        <span class="en">Deploy</span>
+        <p>把策略落成能执行的动作：页面、Listing、内容、渠道与投递。</p>
+      </article>
+      <article class="col">
+        <span class="letter">F</span>
+        <span class="cn">反馈</span>
+        <span class="en">Feedback</span>
+        <p>回收结果，归因复盘，变成下一轮的基线，再回到 A。</p>
+      </article>
+    </div>
+
+    <p class="loop rv">没有 F，数据只是一张报表。有了闭环，每一次执行都在把下一次判断做准。</p>
   </div>
 </section>
 
@@ -241,7 +305,7 @@ a{color:inherit;text-decoration:none}
     <a class="mail rv" href="mailto:info@dienwo.com">info@dienwo.com</a>
 
     <div class="foot">
-      <span class="def">上海滴恩沃科技是一家 AI 公司。自有产品滴恩 GEO（dewgeo.cn）用公开数据给企业做营销诊断；服务为 FDE 现场部署项目与决策咨询。不接收客户的个人或公司经营数据。</span>
+      <span class="def">上海滴恩沃科技是一家 AI 公司，依托数字化为企业获客提供解决方案。方法论 ASDF：分析（Analyze）、策略（Strategize）、部署（Deploy）、反馈（Feedback），四个动作闭环，由十二个 AI 角色执行。自有产品滴恩 GEO（dewgeo.cn）用公开数据做营销诊断；服务为 FDE 现场部署与决策咨询。不接收客户的个人或公司经营数据。</span>
       <span>© 2026 DIENWO · 上海</span>
     </div>
   </div>
@@ -278,7 +342,6 @@ a{color:inherit;text-decoration:none}
 </script>
 
 <script>
-document.body.classList.remove('no-js');
 (function(){
   var hd=document.getElementById('hd');
   function onScroll(){ hd.classList.toggle('solid', window.scrollY>40); }
