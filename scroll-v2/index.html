@@ -1,0 +1,96 @@
+<!doctype html><html lang=zh-CN><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>滴恩沃 · AI 获客诊断｜滚动体验</title>
+<style>
+*{box-sizing:border-box}html{background:#060a0c;color:#f0f6f5;--g:#c0ff67;--m:#acbcbf;--l:#ffffff24;scroll-behavior:auto}body{margin:0;font:17px/1.7 system-ui,"PingFang SC",sans-serif}button,a{color:inherit;font:inherit;text-decoration:none;cursor:pointer;background:none;border:none;padding:0}button:hover,a:hover,button[aria-pressed=true]{color:var(--g)}:focus-visible{outline:2px solid var(--g);outline-offset:5px}.mono,small,.logo,kbd{font:12px/1.6 ui-monospace,Menlo,monospace;letter-spacing:.1em}main,header,footer,.bar{width:min(88%,1480px);margin:auto}header,.bar,footer,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:20px}header{height:84px;border-bottom:1px solid var(--l);position:relative;z-index:3}.logo{font:bold 20px Arial;letter-spacing:.19em}.logo i,small,.lime{color:var(--g)}nav{gap:38px;font-size:14px}#pause{border:1px solid #ffffff40;padding:7px 14px;border-radius:30px;font-size:13px;min-width:108px}.stage{min-height:calc(100svh - 158px);display:grid;grid-template-columns:45% 55%;align-items:center}.copy{position:relative;z-index:1;padding:62px 0}small{display:block}small:before{content:'';display:inline-block;width:24px;height:1px;vertical-align:middle;margin-right:12px;background:currentColor}h1,h2,h3,p{margin:0}h1{font-size:clamp(43px,4.65vw,84px);line-height:1.2;letter-spacing:-.045em;margin:28px 0}p{color:var(--m);max-width:26em}.copy p{font-size:clamp(16px,1.28vw,21px);max-width:23em}.cta{margin-top:38px;display:inline-flex;align-items:center;gap:36px;padding:14px 24px;background:var(--g);color:#101905;font-weight:650;font-size:16px;border-radius:4px}.cta:hover{background:white;color:black}.visual{position:relative;aspect-ratio:1.1;margin:0 -8% 0 -5%;background:radial-gradient(ellipse,#17494b50,transparent 66%)}canvas{position:absolute;inset:0;width:100%;height:100%}.node{position:absolute;padding:7px 13px;border:1px solid #7eb0ae70;border-radius:4px;background:#0b171bdb;font-size:14px;display:flex;align-items:center;gap:9px}.node:before{content:'';width:6px;height:6px;background:#78e9f8;border-radius:50%;box-shadow:0 0 10px #78e9f8}.node[aria-pressed=true]{border-color:var(--g)}.node[aria-pressed=true]:before{background:var(--g)}.n0{top:19%;left:14%}.n1{right:6%;top:40%}.n2{bottom:22%;left:8%}.readout{position:absolute;bottom:4%;left:0;width:100%;text-align:center;font-size:14px;color:#c1d4d6}.readout span{color:var(--g);margin-right:12px}.bar{height:74px;border-top:1px solid var(--l);color:var(--m);font-size:13px}.bar b{color:var(--g);margin-right:10px}.bar a{font-size:19px}.demo{padding:100px 0 80px}h2{font-size:clamp(32px,3.5vw,58px);line-height:1.25;letter-spacing:-.035em;margin:22px 0 36px}.lab{display:grid;grid-template-columns:34% 1fr;border-block:1px solid var(--l)}.steps{display:grid}.steps button{text-align:left;border-bottom:1px solid var(--l);padding:24px 10px;color:#a7b6ba;font-size:19px}.steps button:last-child{border:none}.steps button[aria-pressed=true]{color:var(--g);background:linear-gradient(90deg,#c0ff6710,transparent);box-shadow:inset 2px 0 var(--g)}.steps span{margin:0 1.5em;color:inherit}.panel{padding:40px 8%;background:linear-gradient(145deg,#0d1b20,#0a1012);min-height:408px;display:flex;flex-direction:column;justify-content:center}.panel h3{font-size:clamp(23px,2vw,34px);line-height:1.45;margin:16px 0 26px}.panel p{max-width:40em}.fact{padding:12px 0;border-top:1px solid var(--l);display:flex;gap:25px}.fact em{font-style:normal;min-width:5em;color:#7cdee9}.panel button{align-self:flex-start;color:var(--g);margin-top:22px}.method{padding:50px 0 100px}.keys,.keys div{display:flex;gap:10px}.keys{gap:32px;flex-wrap:wrap;margin-bottom:20px}.keys button{width:clamp(60px,6.5vw,102px);aspect-ratio:1;border:1px solid #fff3;border-radius:6px;color:#bac9ce;background:#0b1114;font-size:14px}.keys button[aria-pressed=true]{color:var(--g);border-color:var(--g);box-shadow:0 0 28px #befb5517}.keys div+div button[aria-pressed=true]{color:#85edff;border-color:currentColor}kbd{display:block;font-size:22px}.method p{max-width:38em;min-height:5em}footer{border-top:1px solid var(--l);padding:30px 0;color:var(--m);font-size:13px}
+@media(max-width:900px){nav a{display:none}.stage{display:flex;flex-direction:column;align-items:stretch}.copy{padding:46px 0 0}.copy p{max-width:30em}.visual{width:min(100%,590px);margin:0 auto;align-self:center}.lab{display:block}.steps{grid-template-columns:repeat(4,1fr)}.steps button{font-size:14px;text-align:center;padding:14px 0}.steps span{display:none}.steps button[aria-pressed=true]{box-shadow:inset 0 -2px var(--g)}.panel{padding:26px 6%}.demo{padding:64px 0}.node{font-size:12px;padding:4px 7px}.n0{left:6%;top:15%}.n1{right:2%}.n2{left:3%}.readout{bottom:0;font-size:13px}header{height:66px}.bar{height:56px;margin-top:22px}.bar .mono{display:none}.cta{margin-top:24px;padding:11px 18px}h1{font-size:clamp(36px,9.7vw,60px);margin:18px 0}.keys{gap:12px}.keys div{gap:7px}.fact{display:block}.fact em{display:block;font-size:14px}.panel p{font-size:16px}.logo{font-size:16px}#pause{min-width:94px;padding:6px 9px}footer{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:radial-gradient(ellipse at 75% 12%,#0c1b20,transparent 25%)}header{position:sticky;top:0;background:#060a0cee;height:68px;width:100%;padding:0 6%;backdrop-filter:blur(14px)}#meter{position:absolute;height:2px;background:var(--g);left:0;bottom:0;transform-origin:left;width:100%;transform:scaleX(0)}
+#journey{display:grid;grid-template-columns:45% 55%;position:relative}.part{min-height:calc(100svh - 68px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:54px 0;scroll-margin-top:68px}.part h2{font-size:clamp(32px,3.65vw,68px);margin:24px 0}.part p{max-width:24em}.part+.part{border-top:1px solid var(--l)}.part .fact{display:block;max-width:25em;padding:15px 0}.fact em{font-size:14px}.part .cta{margin-top:26px}
+aside{position:sticky;top:68px;height:calc(100svh - 68px);display:flex;flex-direction:column;align-items:center;justify-content:center;align-self:start;grid-column:2;grid-row:1}.visual{width:min(110%,84svh);margin:0}.readout{bottom:3%}.map{display:flex;gap:16px;justify-content:center;width:100%;font-size:13px}.map button{padding:10px 0;color:var(--m);border-top:2px solid #ffffff24;flex:1;max-width:106px}.map button[aria-pressed=true]{border-color:var(--g);color:var(--g)}.map span{margin-right:5px;font-size:11px}.node{transition:background .25s}.readout{text-shadow:0 2px 6px #000}.method{padding:12vh 0;scroll-margin-top:68px;border-top:1px solid var(--l)}.keys{perspective:850px}.keys button{position:relative;transform-origin:50% 100%}.keys button:hover{background:#173230}.keys button[aria-pressed=true]{background:#20321c}.method p{margin:24px 0;font-size:19px}.offers{padding:8vh 0 14vh;border-top:1px solid var(--l)}summary{cursor:pointer;font-size:clamp(19px,2vw,32px);padding:22px 0;display:flex;justify-content:space-between;align-items:center}summary::-webkit-details-marker{display:none}summary:after{content:'＋';color:var(--g)}details[open] summary:after{content:'−'}details{border-top:1px solid var(--l)}details p{padding-bottom:28px;max-width:40em}html.still *{transition:none!important}
+@media(max-width:900px){header{height:56px}#journey{display:flex;flex-direction:column}aside{top:56px;height:43svh;width:100%;background:#081013;z-index:2;box-shadow:0 0 0 7vw #081013;clip-path:inset(0 -7vw);justify-content:space-between}.visual{width:min(100%,calc(47svh - 50px));flex-shrink:0}.map{gap:6px;font-size:12px}.map button{padding:6px 0}.map span{display:none}.part{min-height:62svh;scroll-margin-top:calc(43svh + 56px);padding:32px 0;justify-content:center}.part:first-child{min-height:calc(57svh - 56px);padding:18px 0}.part h1{font-size:clamp(30px,8.6vw,45px);margin:12px 0}.part .cta{margin-top:14px;font-size:14px;padding:9px 16px}.part h2{margin:15px 0;font-size:28px}.part p{font-size:16px}.part .fact{padding:9px 0}.readout{font-size:12px;white-space:nowrap;left:50%;transform:translateX(-50%);width:max-content;bottom:0}.method{padding:80px 0}.keys button{width:clamp(56px,15vw,80px)}}
+@media(max-height:560px){#journey{display:block}aside{position:relative;top:auto;height:auto;box-shadow:none}.visual{width:min(88%,360px)}.part{scroll-margin-top:64px;min-height:85vh}}
+[hidden]{display:none!important}</style>
+<header><a class=logo href="#home">DIENWO<i>.</i></a><nav><a href="#demo">诊断演示</a><a href="#method">工作方法</a><button id=pause>Ⅱ　暂停动效</button></nav><div id=meter></div></header><main id=home><div id=journey><aside><div class=visual><canvas aria-hidden=true></canvas><button class="node n0">商品页</button><button class="node n1">竞品页</button><button class="node n2">AI 回答</button><div class=readout aria-live=polite></div></div><div class=map></div></aside><div id=chapters><section class=part><small>滴恩沃　/　AI 获客诊断</small><h1>买家选你之前，<br>在比较<span class=lime>什么？</span></h1><p>滴恩 AI 对照你的商品页、竞品和 AI 回答，找出买家关心、你的页面却没讲清楚的信息。</p><a class=cta href="#demo">下滑看诊断 <span>↓</span></a></section>
+<section class=part id=demo><small>01 / 电脑包 · 模拟诊断</small><h2>同样是 14 英寸，<br>为什么还要问客服？</h2><div class=fact><em>买家的问题</em><p>“我的电脑宽 32 厘米，这只包能拉上拉链吗？”</p></div><div class=fact><em>点选图上的三个来源</em><p>你的商品页只写了屏幕尺寸。竞品列出了开口宽度，AI 回答也建议核对机身长宽。</p></div></section>
+<section class=part><small>02 / 找出信息缺口</small><h2>屏幕对角线，<br>回答不了开口有多宽。</h2><p>买家需要的是能自己核对的数字。现在还不知道这只包的开口宽度，也无法判断信息缺失是否影响成交。</p><button class=cta id=measure>切换查看 · 电脑机身 ↔</button></section>
+<section class=part><small>03 / 诊断建议</small><h2>先量开口，<br>再补一张适配表。</h2><div class=fact><em>商品页怎么改</em><p>标出开口宽度、内部长宽和厚度，附上实测能放下的机型。</p></div><div class=fact><em>改完怎么查</em><p>用同一个问题重新提问，检查能否直接从商品页得到答案。</p></div><a class=cta href="#method">了解工作方法 ↓</a></section>
+</div></div><section class=method id=method><small>04　/　ASDF × JKL</small><h2>左手推进，右手承接。</h2><div class=keys><div></div><div></div></div><p id=explain aria-live=polite></p></section>
+<section class=offers><small>05 / 与滴恩沃合作</small><h2>你想先解决哪件事？</h2>
+<details open><summary>查一查我的商品页</summary><p>滴恩 AI 用公开信息对照商品、竞品和 AI 回答，整理判断依据和修改建议。</p><a class=lime href="https://ai.dienwo.com/">前往产品登录页 ↗</a><br><br></details>
+<details><summary>让团队用上这套流程</summary><p>现场部署服务从一项具体工作开始，梳理数据、人工确认和交付环节，再决定如何接入 AI。</p><a class=lime href="mailto:info@dienwo.com?subject=现场部署">邮件咨询部署 ↗</a></details>
+<details><summary>判断这件事值不值得投入</summary><p>决策咨询帮助你厘清目标、成本和优先级。邮件里可以附上商品链接和最想解决的一个问题。</p><a class=lime href="mailto:info@dienwo.com?subject=决策咨询">邮件预约咨询 ↗</a></details></section></main>
+<footer><span>DIENWO　/　官网动效概念稿 · 虚构商品示例</span><a href="#home">回到顶部 ↑</a></footer>
+<script>
+const $=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll(s)),reduce=matchMedia('(prefers-reduced-motion: reduce)'),canvas=$('canvas'),ctx=canvas.getContext('2d'),pi=Math.PI;
+let source=0,run=!reduce.matches,t=0,last=0,px=0,py=0,scroll=0,visible=true;
+function press(list,i){all(list).forEach((b,j)=>b.setAttribute('aria-pressed',i===j))}
+let stage=0, part=0, laptop=false,previous='';
+function select(i){source=i;press('.node',i);caption();draw()}
+function caption(){let id=[part,source,laptop].join();if(id===previous)return;previous=id;$('.readout').innerHTML='<span>模拟示例</span>'+(part<2?['商品页 · 仅标注 14 英寸','竞品页 · 标注开口宽度','AI 回答 · 建议核对机身长宽'][source]:part===2?(laptop?'电脑机身宽 32 厘米':'电脑包开口宽度待测'):'建议 · 补充实测适配表')}
+all('.node').forEach((b,i)=>b.onclick=()=>select(i));
+const points=Array.from({length:6200},(_,i)=>{let y=1-2*(i+.5)/6200,r=Math.sqrt(1-y*y),a=2.39996323*i;return [r*Math.cos(a),y,r*Math.sin(a),Math.sin(a*7)*.5+.5]});
+function draw(){
+const split=ease(stage),bag=ease(stage-1),sheet=ease(stage-2);
+const w=canvas.width,h=canvas.height;if(!w)return;ctx.setTransform(w/1100,0,0,h/1000,0,0);ctx.clearRect(0,0,1100,1000);ctx.save();ctx.translate(550+px*19,474+py*17);ctx.rotate((-.28+px*.08)*(1-split));
+ctx.globalAlpha=1-split;
+for(let j=0;j<3;j++){ctx.beginPath();ctx.ellipse(0,0,468-j*36,141+j*26,j*.83-.35,0,2*pi);ctx.strokeStyle=j===source?'#baff7566':'#93e5fc40';ctx.lineWidth=1.4;ctx.stroke();let a=t*.55+j*2.1,ang=j*.83-.35,x=(468-j*36)*Math.cos(a),y=(141+j*26)*Math.sin(a);ctx.beginPath();ctx.arc(x*Math.cos(ang)-y*Math.sin(ang),x*Math.sin(ang)+y*Math.cos(ang),j===source?7:4,0,2*pi);ctx.fillStyle=j===source?'#ceff84':'#96eaff';ctx.fill()}
+let a=t*.16+scroll+px*.2,c=Math.cos(a),s=Math.sin(a),tilt=.3+py*.16,ct=Math.cos(tilt),st=Math.sin(tilt);
+let buckets=Array.from({length:12},()=>[]);
+const loc=[[-225,-145],[225,-145],[0,192]];
+let n=0;
+for(let [x,y,z,k] of points){let X=c*x-s*z,Z=s*x+c*z,Y=y*ct-Z*st;Z=Z*ct+y*st;let f=Math.sin(5*X+4*Y+t*.7)+Math.cos(Y*8-3*Z-t*.55),r=(290+22*f+10*Math.sin(13*X+7*Z+t))*(1+.14*Z),v=Y+.32*Math.sin(3*X+t*.5)+.12*f,band=Math.abs(v-(source-1)*.38)<.105,level=Math.min(5,Math.floor((Z+1)*2.5+k));
+let g=n%3,B=loc[g],u=X*r*(1-split)+(B[0]+X*r*.405)*split,vv=Y*r*(1-split)+(B[1]+Y*r*.405)*split;
+if(split>.5)band=g===source;
+if(bag>0){
+let j=n%100,h=Math.floor(n/100),q=j/99-.5,m=h/61-.5;
+let edge=j<2||j>97||h<2||h>59,handle=h<9&&j>32&&j<67;
+let bx=q*668,by=m*402+45;
+if(handle&&!laptop){bx=q*790;by=-151-105*Math.sin((j-32)*pi/35)+h*2}
+if(laptop){bx*=.87;by-=48}
+let tilt=.36*(1-bag)+.095*Math.sin(t*.65),depth=(n%5)*7;
+u=u*(1-bag)+(bx*Math.cos(tilt)+depth*Math.sin(tilt))*bag;vv=vv*(1-bag)+(by+bx*tilt*.3)*bag;
+if(bag>.45){band=h<3&&!handle||laptop&&h>58;level=edge||handle||h===10?5:(j%5===0||h%5===0?1:0)}
+if(sheet>0){
+let mark=h>11&&h<49&&j>13&&j<86;
+let sx=q*465,sy=m*606;
+if(mark){sx=q*398;sy=(j<42?j-42:42-j)*3.2+68+(h-30)*.52}
+u=u*(1-sheet)+sx*sheet;vv=vv*(1-sheet)+sy*sheet;
+if(sheet>.45){band=mark;level=mark||edge||h===7&&j>12&&j<64||h===54&&j>12&&j<85?5:0}
+}}
+n++;buckets[level+(band?6:0)].push(u,vv)}
+for(let i=0;i<12;i++){let l=i%6,b=buckets[i];ctx.fillStyle=i>=6?'#caff77':'#85e5f2';ctx.globalAlpha=.12+l*.158;let size=1.25+l*.52;ctx.beginPath();for(let j=0;j<b.length;j+=2)ctx.rect(b[j],b[j+1],size,size);ctx.fill()}ctx.restore();
+ctx.save();ctx.globalAlpha=1-split;
+let [u,v]=[[221,222],[870,432],[160,757]][source],z=(t*.52+.33)%1;
+ctx.beginPath();ctx.moveTo(u,v);ctx.lineTo(550,474);ctx.strokeStyle='#bfff695e';ctx.setLineDash([4,7]);ctx.stroke();ctx.setLineDash([]);
+ctx.beginPath();ctx.arc(u+(550-u)*z,v+(474-v)*z,6,0,pi*2);ctx.fillStyle='#d5ff9f';ctx.fill()
+ctx.restore();
+if(bag>.5&&sheet<.6){ctx.save();ctx.globalAlpha=bag*(1-sheet);ctx.strokeStyle='#c0ff67';ctx.lineWidth=2;let l=laptop?290:334;ctx.beginPath();ctx.moveTo(550-l,165);ctx.lineTo(550+l,165);for(let x of [550-l,550+l]){ctx.moveTo(x,150);ctx.lineTo(x,183)}ctx.stroke();ctx.fillStyle='#c0ff67';ctx.font='bold 38px monospace';ctx.textAlign='center';ctx.fillText(laptop?'32 cm':'? cm',550,130);ctx.restore()}}
+function resize(){let d=Math.min(devicePixelRatio,2);canvas.width=canvas.clientWidth*d;canvas.height=canvas.clientHeight*d;draw()}
+function frame(now){pending=0;if(!run||!visible)return;if(now-last>32){t+=Math.min(.06,(now-last)/1000);last=now;draw()}schedule()}
+let pending=0;function schedule(){if(!pending)pending=requestAnimationFrame(frame)}function play(on){run=on;document.documentElement.classList.toggle('still',!run);update();$('#pause').textContent=on?'Ⅱ　暂停动效':'▷　播放动效';if(on&&visible)schedule()}
+$('#pause').onclick=()=>play(!run);reduce.onchange=e=>play(!e.matches);
+$('.visual').onpointermove=e=>{if(!run||e.pointerType!=='mouse')return;let r=canvas.getBoundingClientRect();px=(e.clientX-r.left)/r.width-.5;py=(e.clientY-r.top)/r.height-.5};
+const parts=all('.part'),clamp=x=>Math.max(0,Math.min(1,x));
+function ease(x){x=clamp(x);return x*x*(3-2*x)}
+const buttons=all('.node');
+parts.forEach((a,i)=>{let b=document.createElement('button');b.innerHTML='<span>0'+i+'</span>'+['获客诊断','对照','判断','建议'][i];b.onclick=()=>a.scrollIntoView({behavior:run?'smooth':'instant'});$('.map').append(b)});
+$('#measure').onclick=()=>{laptop=!laptop;$('#measure').textContent='切换查看 · '+(laptop?'电脑包开口':'电脑机身')+' ↔';caption();draw()};
+function update(){
+let mobile=innerWidth<=900,offset=innerHeight<=560?64:mobile?$('aside').offsetHeight+56:68;
+let distance=parts.map(a=>a.getBoundingClientRect().top-offset),pos=0;
+for(let i=0;i<3;i++)pos+=clamp(-distance[i]/(distance[i+1]-distance[i]));
+part=Math.round(pos);stage=run?Math.floor(pos)+clamp((pos%1-.24)/.52):part;scroll=run?pos*2.3:part*2.3;press('.map button',part);caption();
+let spread=ease(stage),hide=ease(stage-1);
+buttons.forEach((b,i)=>{let x=[14,80,8][i]*(1-spread)+[29.5,70.5,50][i]*spread,y=[19,40,78][i]*(1-spread)+[14,14,83][i]*spread;
+b.style.left=x+'%';b.style.top=y+'%';b.style.right=b.style.bottom='auto';b.style.transform='translate(-'+([10,80,10][i]*(1-spread)+50*spread)+'%,-50%)';b.style.opacity=1-hide;b.hidden=part>1});
+$('#meter').style.transform='scaleX('+scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)+')';
+let kpos=(innerHeight-$('.keys').getBoundingClientRect().top)/innerHeight;
+all('.keys button').forEach((b,i)=>{let a=run?1-ease(kpos*3-i*.08):0;b.style.transform='translateY('+a*42+'px) rotateX('+a*62+'deg)'});
+if(!run&&visible)draw()}
+let queued=false;
+addEventListener('scroll',()=>{if(!queued){queued=true;requestAnimationFrame(()=>{queued=false;update()})}},{passive:true});addEventListener('resize',()=>{resize();update()});
+document.addEventListener('click',e=>{let link=e.target.closest('a[href^="#"]');if(link){e.preventDefault();$(link.hash).scrollIntoView({behavior:run?'smooth':'instant'})}});
+new IntersectionObserver(([e])=>{if(visible!==e.isIntersecting){visible=e.isIntersecting;if(visible&&run)schedule()}}).observe(canvas);const keys=['分析|对照商品页、竞品和 AI 回答，找到买家无法确认的尺寸信息。','策略|优先解决「能否放下」这个购买前的问题，先补尺寸，再考虑增加更多卖点。','部署|把已核实的实测数据写入适配表，交给商家确认后更新页面。','反馈|用原问题复查页面，并观察同类咨询是否减少。','论证|逐项检查依据。竞品有适配表，只能说明信息存在差异，不能证明它带来了更多成交。','认知|把测量方法、尺寸字段和已验证机型保存下来，供同类商品复用。','闭环|将复查中仍答不清的问题带回下一轮分析。'];
+function key(i){press('.keys button',i);$('#explain').textContent=(i<4?'推进 · ':'承接 · ')+keys[i].replace('|','　')}
+Array.from('ASDFJKL').forEach((k,i)=>{let b=document.createElement('button');b.innerHTML='<kbd>'+k+'</kbd>'+keys[i].split('|')[0];b.onclick=()=>key(i);all('.keys div')[+(i>=4)].append(b)});key(0);
+resize();select(0);play(run)
+</script></html>
